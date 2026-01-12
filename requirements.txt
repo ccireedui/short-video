@@ -1,0 +1,8 @@
+TikTokApi
+edge-tts
+moviepy
+requests
+openai
+google-generativeai
+playwright
+python-dotenv
